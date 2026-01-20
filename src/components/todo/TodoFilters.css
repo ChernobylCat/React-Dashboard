@@ -1,0 +1,94 @@
+/* TodoFilters Styles */
+
+.todo-filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    margin-top: 0.75rem;
+    flex-wrap: wrap;
+}
+
+/* Stats */
+.todo-stats {
+    display: flex;
+    align-items: center;
+}
+
+.todo-count {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+}
+
+.todo-count strong {
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+/* Filter Buttons */
+.todo-filter-buttons {
+    display: flex;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    background: var(--color-surface-hover);
+    border-radius: var(--radius-md);
+}
+
+.todo-filter-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    font-family: inherit;
+    color: var(--color-text-secondary);
+    background: transparent;
+    border: none;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.todo-filter-btn:hover {
+    color: var(--color-text);
+}
+
+.todo-filter-btn:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 1px;
+}
+
+.todo-filter-btn-active {
+    color: var(--color-primary);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Actions */
+.todo-actions-right {
+    display: flex;
+    align-items: center;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .todo-filters {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+    }
+
+    .todo-filter-buttons {
+        justify-content: center;
+        order: -1;
+    }
+
+    .todo-stats {
+        justify-content: center;
+    }
+
+    .todo-actions-right {
+        justify-content: center;
+    }
+}

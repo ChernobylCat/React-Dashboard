@@ -1,0 +1,74 @@
+/* TodoForm Styles */
+
+.todo-form {
+    margin-bottom: 2rem;
+}
+
+.todo-form-input-wrapper {
+    display: flex;
+    gap: 0.75rem;
+    align-items: stretch;
+}
+
+.todo-form-input {
+    flex: 1;
+    padding: 1rem 1.25rem;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--color-text);
+    background: var(--color-surface);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-fast);
+}
+
+.todo-form-input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.todo-form-input:hover:not(:disabled) {
+    border-color: var(--color-border-hover);
+}
+
+.todo-form-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 4px var(--color-primary-alpha);
+}
+
+.todo-form-input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.todo-form-input-error {
+    border-color: var(--color-danger);
+}
+
+.todo-form-input-error:focus {
+    box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.15);
+}
+
+.todo-form-error {
+    margin: 0.75rem 0 0;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8125rem;
+    color: var(--color-danger);
+    background: rgba(239, 68, 68, 0.08);
+    border-radius: var(--radius-md);
+}
+
+/* Animation for button */
+.todo-form .btn {
+    min-width: 100px;
+}
+
+@media (max-width: 480px) {
+    .todo-form-input-wrapper {
+        flex-direction: column;
+    }
+
+    .todo-form .btn {
+        width: 100%;
+    }
+}
